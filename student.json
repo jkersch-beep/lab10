@@ -1,0 +1,17 @@
+[
+    {
+        "name": "John",
+        "major": "Buisness",
+        "grade": "A+"
+    },
+    {
+        "name": "Smith",
+        "major": "Data Science",
+        "grade": "B+"
+    },
+    {
+        "name": "Will",
+        "major": "Communication",
+        "grade": "A-"
+    }
+]
